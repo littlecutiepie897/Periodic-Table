@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Periodic Table</title>
+  <style>
+    table { border-collapse: collapse; }
+    td {
+      width: 90px;
+      height: 80px;
+      text-align: center;
+      vertical-align: middle;
+      font-size: 11px;
+      border: 1px solid black;
+    }
+    td.empty { border: none; }
+    .num { font-weight: bold; font-size: 10px; }
+    .sym { font-weight: bold; font-size: 18px; }
+    .mass { font-size: 10px; color: gray; }
+  </style>
+</head>
+<body>
+  <h1>Periodic Table of Elements</h1>
+  <table>
+    <!-- Period 1 -->
+    <tr>
+      <td><span class="num">1</span><br><span class="sym">H</span><br>Hydrogen<br><span class="mass">1.008</span></td>
+      <td colspan="16" class="empty"></td>
+      <td><span class="num">2</span><br><span class="sym">He</span><br>Helium<br><span class="mass">4.0026</span></td>
+    </tr>
+
+    <!-- Period 2 -->
+    <tr>
+      <td><span class="num">3</span><br><span class="sym">Li</span><br>Lithium<br><span class="mass">6.94</span></td>
+      <td><span class="num">4</span><br><span class="sym">Be</span><br>Beryllium<br><span class="mass">9.0122</span></td>
+      <td colspan="10" class="empty"></td>
+      <td><span class="num">5</span><br><span class="sym">B</span><br>Boron<br><span class="mass">10.81</span></td>
+      <td><span class="num">6</span><br><span class="sym">C</span><br>Carbon<br><span class="mass">12.011</span></td>
+      <td><span class="num">7</span><br><span class="sym">N</span><br>Nitrogen<br><span class="mass">14.007</span></td>
+      <td><span class="num">8</span><br><span class="sym">O</span><br>Oxygen<br><span class="mass">15.999</span></td>
+      <td><span class="num">9</span><br><span class="sym">F</span><br>Fluorine<br><span class="mass">18.998</span></td>
+      <td><span class="num">10</span><br><span class="sym">Ne</span><br>Neon<br><span class="mass">20.180</span></td>
+    </tr>
+
+    <!-- Period 3 -->
+    <tr>
+      <td><span class="num">11</span><br><span class="sym">Na</span><br>Sodium<br><span class="mass">22.990</span></td>
+      <td><span class="num">12</span><br><span class="sym">Mg</span><br>Magnesium<br><span class="mass">24.305</span></td>
+      <td colspan="10" class="empty"></td>
+      <td><span class="num">13</span><br><span class="sym">Al</span><br>Aluminium<br><span class="mass">26.982</span></td>
+      <td><span class="num">14</span><br><span class="sym">Si</span><br>Silicon<br><span class="mass">28.085</span></td>
+      <td><span class="num">15</span><br><span class="sym">P</span><br>Phosphorus<br><span class="mass">30.974</span></td>
+      <td><span class="num">16</span><br><span class="sym">S</span><br>Sulfur<br><span class="mass">32.06</span></td>
+      <td><span class="num">17</span><br><span class="sym">Cl</span><br>Chlorine<br><span class="mass">35.45</span></td>
+      <td><span class="num">18</span><br><span class="sym">Ar</span><br>Argon<br><span class="mass">39.948</span></td>
+    </tr>
+
+    <!-- Period 4 -->
+    <tr>
+      <td><span class="num">19</span><br><span class="sym">K</span><br>Potassium<br><span class="mass">39.098</span></td>
+      <td><span class="num">20</span><br><span class="sym">Ca</span><br>Calcium<br><span class="mass">40.078</span></td>
+      <td><span class="num">21</span><br><span class="sym">Sc</span><br>Scandium<br><span class="mass">44.956</span></td>
+      <td><span class="num">22</span><br><span class="sym">Ti</span><br>Titanium<br><span class="mass">47.867</span></td>
+      <td><span class="num">23</span><br><span class="sym">V</span><br>Vanadium<br><span class="mass">50.942</span></td>
+      <td><span class="num">24</span><br><span class="sym">Cr</span><br>Chromium<br><span class="mass">51.996</span></td>
+      <td><span class="num">25</span><br><span class="sym">Mn</span><br>Manganese<br><span class="mass">54.938</span></td>
+      <td><span class="num">26</span><br><span class="sym">Fe</span><br>Iron<br><span class="mass">55.845</span></td>
+      <td><span class="num">27</span><br><span class="sym">Co</span><br>Cobalt<br><span class="mass">58.933</span></td>
+      <td><span class="num">28</span><br><span class="sym">Ni</span><br>Nickel<br><span class="mass">58.693</span></td>
+      <td><span class="num">29</span><br><span class="sym">Cu</span><br>Copper<br><span class="mass">63.546</span></td>
+      <td><span class="num">30</span><br><span class="sym">Zn</span><br>Zinc<br><span class="mass">65.38</span></td>
+      <td><span class="num">31</span><br><span class="sym">Ga</span><br>Gallium<br><span class="mass">69.723</span></td>
+      <td><span class="num">32</span><br><span class="sym">Ge</span><br>Germanium<br><span class="mass">72.630</span></td>
+      <td><span class="num">33</span><br><span class="sym">As</span><br>Arsenic<br><span class="mass">74.922</span></td>
+      <td><span class="num">34</span><br><span class="sym">Se</span><br>Selenium<br><span class="mass">78.971</span></td>
+      <td><span class="num">35</span><br><span class="sym">Br</span><br>Bromine<br><span class="mass">79.904</span></td>
+      <td><span class="num">36</span><br><span class="sym">Kr</span><br>Krypton<br><span class="mass">83.798</span></td>
+    </tr>
+
+    <!-- Period 5 -->
+    <tr>
+      <td><span class="num">37</span><br><span class="sym">Rb</span><br>Rubidium<br><span class="mass">85.468</span></td>
+      <td><span class="num">38</span><br><span class="sym">Sr</span><br>Strontium<br><span class="mass">87.62</span></td>
+      <td><span class="num">39</span><br><span class="sym">Y</span><br>Yttrium<br><span class="mass">88.906</span></td>
+      <td><span class="num">40</span><br><span class="sym">Zr</span><br>Zirconium<br><span class="mass">91.224</span></td>
+      <td><span class="num">41</span><br><span class="sym">Nb</span><br>Niobium<br><span class="mass">92.906</span></td>
+      <td><span class="num">42</span><br><span class="sym">Mo</span><br>Molybdenum<br><span class="mass">95.95</span></td>
+      <td><span class="num">43</span><br><span class="sym">Tc</span><br>Technetium<br><span class="mass">98</span></td>
+      <td><span class="num">44</span><br><span class="sym">Ru</span><br>Ruthenium<br><span class="mass">101.07</span></td>
+      <td><span class="num">45</span><br><span class="sym">Rh</span><br>Rhodium<br><span class="mass">102.91</span></td>
+      <td><span class="num">46</span><br><span class="sym">Pd</span><br>Palladium<br><span class="mass">106.42</span></td>
+      <td><span class="num">47</span><br><span class="sym">Ag</span><br>Silver<br><span class="mass">107.87</span></td>
+      <td><span class="num">48</span><br><span class="sym">Cd</span><br>Cadmium<br><span class="mass">112.41</span></td>
+      <td><span class="num">49</span><br><span class="sym">In</span><br>Indium<br><span class="mass">114.82</span></td>
+      <td><span class="num">50</span><br><span class="sym">Sn</span><br>Tin<br><span class="mass">118.71</span></td>
+      <td><span class="num">51</span><br><span class="sym">Sb</span><br>Antimony<br><span class="mass">121.76</span></td>
+      <td><span class="num">52</span><br><span class="sym">Te</span><br>Tellurium<br><span class="mass">127.60</span></td>
+      <td><span class="num">53</span><br><span class="sym">I</span><br>Iodine<br><span class="mass">126.90</span></td>
+      <td><span class="num">54</span><br><span class="sym">Xe</span><br>Xenon<br><span class="mass">131.29</span></td>
+    </tr>
+
+    <!-- Period 6 -->
+    <tr>
+      <td><span class="num">55</span><br><span class="sym">Cs</span><br>Caesium<br><span class="mass">132.91</span></td>
+      <td><span class="num">56</span><br><span class="sym">Ba</span><br>Barium<br><span class="mass">137.33</span></td>
+      <td><span class="num">57-71</span><br>Lanthanides<br><span class="mass">--</span></td>
+      <td><span class="num">72</span><br><span class="sym">Hf</span><br>Hafnium<br><span class="mass">178.49</span></td>
+      <td><span class="num">73</span><br><span class="sym">Ta</span><br>Tantalum<br><span class="mass">180.95</span></td>
+      <td><span class="num">74</span><br><span class="sym">W</span><br>Tungsten<br><span class="mass">183.84</span></td>
+      <td><span class="num">75</span><br><span class="sym">Re</span><br>Rhenium<br><span class="mass">186.21</span></td>
+      <td><span class="num">76</span><br><span class="sym">Os</span><br>Osmium<br><span class="mass">190.23</span></td>
+      <td><span class="num">77</span><br><span class="sym">Ir</span><br>Iridium<br><span class="mass">192.22</span></td>
+      <td><span class="num">78</span><br><span class="sym">Pt</span><br>Platinum<br><span class="mass">195.08</span></td>
+      <td><span class="num">79</span><br><span class="sym">Au</span><br>Gold<br><span class="mass">196.97</span></td>
+      <td><span class="num">80</span><br><span class="sym">Hg</span><br>Mercury<br><span class="mass">200.59</span></td>
+      <td><span class="num">81</span><br><span class="sym">Tl</span><br>Thallium<br><span class="mass">204.38</span></td>
+      <td><span class="num">82</span><br><span class="sym">Pb</span><br>Lead<br><span class="mass">207.2</span></td>
+      <td><span class="num">83</span><br><span class="sym">Bi</span><br>Bismuth<br><span class="mass">208.98</span></td>
+      <td><span class="num">84</span><br><span class="sym">Po</span><br>Polonium<br><span class="mass">209</span></td>
+      <td><span class="num">85</span><br><span class="sym">At</span><br>Astatine<br><span class="mass">210</span></td>
+      <td><span class="num">86</span><br><span class="sym">Rn</span><br>Radon<br><span class="mass">222</span></td>
+    </tr>
+
+    <!-- Period 7 -->
+    <tr>
+      <td><span class="num">87</span><br><span class="sym">Fr</span><br>Francium<br><span class="mass">223</span></td>
+      <td><span class="num">88</span><br><span class="sym">Ra</span><br>Radium<br><span class="mass">226</span></td>
+      <td><span class="num">89-103</span><br>Actinides<br><span class="mass">--</span></td>
+      <td><span class="num">104</span><br><span class="sym">Rf</span><br>Rutherfordium<br><span class="mass">267</span></td>
+      <td><span class="num">105</span><br><span class="sym">Db</span><br>Dubnium<br><span class="mass">268</span></td>
+      <td><span class="num">106</span><br><span class="sym">Sg</span><br>Seaborgium<br><span class="mass">269</span></td>
+      <td><span class="num">107</span><br><span class="sym">Bh</span><br>Bohrium<br><span class="mass">270</span></td>
+      <td><span class="num">108</span><br><span class="sym">Hs</span><br>Hassium<br><span class="mass">269</span></td>
+      <td><span class="num">109</span><br><span class="sym">Mt</span><br>Meitnerium<br><span class="mass">278</span></td>
+      <td><span class="num">110</span><br><span class="sym">Ds</span><br>Darmstadtium<br><span class="mass">281</span></td>
+      <td><span class="num">111</span><br><span class="sym">Rg</span><br>Roentgenium<br><span class="mass">282</span></td>
+      <td><span class="num">112</span><br><span class="sym">Cn</span><br>Copernicium<br><span class="mass">285</span></td>
+      <td><span class="num">113</span><br><span class="sym">Nh</span><br>Nihonium<br><span class="mass">286</span></td>
+      <td><span class="num">114</span><br><span class="sym">Fl</span><br>Flerovium<br><span class="mass">289</span></td>
+      <td><span class="num">115</span><br><span class="sym">Mc</span><br>Moscovium<br><span class="mass">290</span></td>
+      <td><span class="num">116</span><br><span class="sym">Lv</span><br>Livermorium<br><span class="mass">293</span></td>
+      <td><span class="num">117</span><br><span class="sym">Ts</span><br>Tennessine<br><span class="mass">294</span></td>
+      <td><span class="num">118</span><br><span class="sym">Og</span><br>Oganesson<br><span class="mass">294</span></td>
+    </tr>
+  </table>
+
+  <br><br>
+  <!-- Lanthanides -->
+  <table>
+    <tr>
+      <td><span class="num">57</span><br><span class="sym">La</span><br>Lanthanum<br><span class="mass">138.91</span></td>
+      <td><span class="num">58</span><br><span class="sym">Ce</span><br>Cerium<br><span class="mass">140.12</span></td>
+      <td><span class="num">59</span><br><span class="sym">Pr</span><br>Praseodymium<br><span class="mass">140.91</span></td>
+      <td><span class="num">60</span><br><span class="sym">Nd</span><br>Neodymium<br><span class="mass">144.24</span></td>
+      <td><span class="num">61</span><br><span class="sym">Pm</span><br>Promethium<br><span class="mass">145</span></td>
+      <td><span class="num">62</span><br><span class="sym">Sm</span><br>Samarium<br><span class="mass">150.36</span></td>
+      <td><span class="num">63</span><br><span class="sym">Eu</span><br>Europium<br><span class="mass">151.96</span></td>
+      <td><span class="num">64</span><br><span class="sym">Gd</span><br>Gadolinium<br><span class="mass">157.25</span></td>
+      <td><span class="num">65</span><br><span class="sym">Tb</span><br>Terbium<br><span class="mass">158.93</span></td>
+      <td><span class="num">66</span><br><span class="sym">Dy</span><br>Dysprosium<br><span class="mass">162.50</span></td>
+      <td><span class="num">67</span><br><span class="sym">Ho</span><br>Holmium<br><span class="mass">164.93</span></td>
+      <td><span class="num">68</span><br><span class="sym">Er</span><br>Erbium<br><span class="mass">167.26</span></td>
+      <td><span class="num">69</span><br><span class="sym">Tm</span><br>Thulium<br><span class="mass">168.93</span></td>
+      <td><span class="num">70</span><br><span class="sym">Yb</span><br>Ytterbium<br><span class="mass">173.05</span></td>
+      <td><span class="num">71</span><br><span class="sym">Lu</span><br>Lutetium<br><span class="mass">174.97</span></td>
+    </tr>
+  </table>
+
+  <br>
+  <!-- Actinides -->
+  <table>
+    <tr>
+      <td><span class="num">89</span><br><span class="sym">Ac</span><br>Actinium<br><span class="mass">227</span></td>
+      <td><span class="num">90</span><br><span class="sym">Th</span><br>Thorium<br><span class="mass">232.04</span></td>
+      <td><span class="num">91</span><br><span class="sym">Pa</span><br>Protactinium<br><span class="mass">231.04</span></td>
+      <td><span class="num">92</span><br><span class="sym">U</span><br>Uranium<br><span class="mass">238.03</span></td>
+      <td><span class="num">93</span><br><span class="sym">Np</span><br>Neptunium<br><span class="mass">237</span></td>
+      <td><span class="num">94</span><br><span class="sym">Pu</span><br>Plutonium<br><span class="mass">244</span></td>
+      <td><span class="num">95</span><br><span class="sym">Am</span><br>Americium<br><span class="mass">243</span></td>
+      <td><span class="num">96</span><br><span class="sym">Cm</span><br>Curium<br><span class="mass">247</span></td>
+      <td><span class="num">97</span><br><span class="sym">Bk</span><br>Berkelium<br><span class="mass">247</span></td>
+      <td><span class="num">98</span><br><span class="sym">Cf</span><br>Californium<br><span class="mass">251</span></td>
+      <td><span class="num">99</span><br><span class="sym">Es</span><br>Einsteinium<br><span class="mass">252</span></td>
+      <td><span class="num">100</span><br><span class="sym">Fm</span><br>Fermium<br><span class="mass">257</span></td>
+      <td><span class="num">101</span><br><span class="sym">Md</span><br>Mendelevium<br><span class="mass">258</span></td>
+      <td><span class="num">102</span><br><span class="sym">No</span><br>Nobelium<br><span class="mass">259</span></td>
+      <td><span class="num">103</span><br><span class="sym">Lr</span><br>Lawrencium<br><span class="mass">266</span></td>
+    </tr>
+  </table>
+</body>
+</html>
